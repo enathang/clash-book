@@ -41,3 +41,4 @@
     - [Crash course in Cabal and Hackage](./appendix/introduction_to_cabal.md)
     - [How typeclasses work](./appendix/typeclasses.md)
   - [Show me the code: Clash examples](./appendix/clash_examples.md)
+  - [Blackboxes](./appendix/blackboxes.md)
